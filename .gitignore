@@ -1,0 +1,56 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django migration cache
+db.sqlite3
+*.sqlite3
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# Virtual environments
+.env/
+.venv/
+ENV/
+VENV/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+*.env
+.env.*
+!example.env   # örnek env dosyası ekleyebilirsin
+
+# Django static - generated
+staticfiles/
+media/
+
+# Python egg/cache
+*.egg
+*.egg-info/
+dist/
+build/
+
+
+# Python module outputs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Local settings (if you use them)
+/**/local_settings.py
+
+# Coverage / Test
+.coverage
+htmlcov/
+.cache/
+.tox/
+.pytest_cache/
