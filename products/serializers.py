@@ -21,6 +21,11 @@ class ProductCreateSerializer(serializers.ModelSerializer):
         model = Product
         fields = ["name", "slug", "price", "category","stock","description"]
 
+class ProductUpdateSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Product
+        fields = ["name","description", "slug", "stock", "price", "category", "isHome", "isActive"]
+
 class ProductDetailSerializer(serializers.ModelSerializer):
     class Meta:
         model = Product

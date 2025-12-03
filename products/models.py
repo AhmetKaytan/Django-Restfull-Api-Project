@@ -9,7 +9,7 @@ class Product(models.Model):
     slug = models.SlugField()
     isHome = models.BooleanField(default=False)
     isActive = models.BooleanField(default=False)
-    category = models.ForeignKey(Category, on_delete=models.CASCADE, related_name="products")
+    category = models.ForeignKey(Category, on_delete=models.RESTRICT, related_name="products")
 
     def __str__(self):
         return self.name

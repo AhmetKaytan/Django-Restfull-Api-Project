@@ -1,6 +1,6 @@
 from django.urls import path
-from .views import category_list, category_details
+from . import views
 urlpatterns = [
-    path('',category_list, name ='category_list'),
-    path('<int:pk>',category_details, name ='category_details'),
+    path('',views.category_list, name ='category_list'),
+    path('<int:pk>',views.category_details_update_delete, name ='category_details'),
 ]
